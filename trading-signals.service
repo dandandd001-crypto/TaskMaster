@@ -1,0 +1,17 @@
+[Unit]
+Description=Professional Trading Signal System
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/trading-pro
+Environment="PATH=/home/ubuntu/trading-pro/venv/bin:/usr/local/bin:/usr/bin:/bin"
+ExecStart=/home/ubuntu/trading-pro/venv/bin/python3 main.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/home/ubuntu/trading-pro/logs/output.log
+StandardError=append:/home/ubuntu/trading-pro/logs/error.log
+
+[Install]
+WantedBy=multi-user.target
