@@ -1,0 +1,90 @@
+DT to mexc
+2025-10-17 20:50:10 | INFO     | database | 🔌 Database connect
+ions closed
+✅  Watchlist cleaned!
+(venv) ubuntu@ip-172-31-26-23:~/money$ python3 << 'EOF'
+import asyncio                                 main.py
+(venv) ubuntu@ip-172-31-26-23:~/money$ python3 main.py
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   🚀  TRADING SIGNAL SYSTEM - ENTERPRISE GRADE  🚀           ║
+║                                                              ║
+║   Multi-Exchange Futures Signal Generator                   ║
+║   Binance | Bybit | MEXC                                    ║
+║                                                              ║
+║   16+ Technical Indicators | Smart Money Concepts           ║
+║   Real-time Telegram Alerts | No Room For Errors            ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+============================================================
+🚀 TRADING SIGNAL SYSTEM CONFIGURATION
+============================================================
+📊 ACTIVE EXCHANGES:
+  ✅  MEXC
+📱 TELEGRAM:
+  Signal Bot: ✅
+  Monitor Bot: ✅
+💾 DATABASE:
+  Host: localhost:5432
+  Database: trading
+⚙️  SYSTEM:
+  Min Confirmations: 2
+  Scan Interval: 60s
+  Timeframes: 15m, 1h, 4h
+  Backtesting: ❌
+  Dashboard: ✅
+📈 SIGNALS:
+  Medium Signal: 2+ confirmations
+  Strong Signal: 4+ confirmations
+  Max Signals/Hour: 10
+🎯 WATCHLIST: 20 coins
+============================================================
+2025-10-17 20:50:33 | INFO     | main | ✅  Configuration validated su
+ccessfully
+2025-10-17 20:50:33 | INFO     | market_scanner | 🚀 Initializing Tra
+ding Signal System...
+2025-10-17 20:50:33 | INFO     | database | 🔌 Connecting to PostgreS
+QL database...
+2025-10-17 20:50:33 | INFO     | database | ✅  Database initialized s
+uccessfully
+2025-10-17 20:50:33 | INFO     | exchange_manager | 🌐 Initializing e
+xchange connections...
+2025-10-17 20:50:33 | INFO     | mexc | 🚀 Initializing MEXC Futures
+client...
+2025-10-17 20:50:42 | INFO     | exchange | ✅  mexc connection successful
+2025-10-17 20:50:42 | INFO     | mexc | ✅  MEXC Futures initialized - 3120 ma
+rkets loaded
+2025-10-17 20:50:42 | INFO     | exchange_manager | ✅  Initialized 1 exchange
+(s): ['mexc']
+2025-10-17 20:50:42 | INFO     | telegram_signals | ✅  Telegram signal bot in
+itialized
+2025-10-17 20:50:43 | INFO     | telegram_monitoring | ✅  Telegram monitoring
+ bot initialized
+2025-10-17 20:50:43 | INFO     | telegram_monitoring | ✅  Monitoring alert se
+nt: info
+2025-10-17 20:50:43 | INFO     | market_scanner | ✅  All systems initialized
+successfully!
+2025-10-17 20:50:43 | INFO     | main | 🚀 Trading Signal System is now RUNNI
+NG!
+2025-10-17 20:50:43 | INFO     | market_scanner | 🔄 Starting continuous scan
+ (interval: 60s)
+2025-10-17 20:50:43 | INFO     | market_scanner |
+============================================================
+2025-10-17 20:50:43 | INFO     | market_scanner | 🔍 SCAN #1 - 2025-10-17 20:
+50:43 UTC
+2025-10-17 20:50:43 | INFO     | market_scanner | ===========================
+=================================
+2025-10-17 20:50:43 | INFO     | market_scanner | 🏥 Checking exchange health
+...
+2025-10-17 20:50:43 | INFO     | exchange | ✅  mexc connection successful
+2025-10-17 20:50:43 | INFO     | market_scanner | 📊 Scanning markets for sig
+nals...
+2025-10-17 20:50:43 | INFO     | signal_generator | 🔍 Starting market scan..
+.
+2025-10-17 20:50:43 | WARNING  | signal_generator | ⚠️  Watchlist is empty!
+2025-10-17 20:50:43 | INFO     | market_scanner | ℹ️  No signals detected in
+this scan
+2025-10-17 20:50:44 | INFO     | telegram_monitoring | ✅  Monitoring alert se
+nt: info
+2025-10-17 20:50:44 | INFO     | market_scanner | 😴 Sleeping for 60s until n
+ext scan...

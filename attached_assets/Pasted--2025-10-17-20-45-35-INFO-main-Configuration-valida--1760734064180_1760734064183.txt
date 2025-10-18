@@ -1,0 +1,175 @@
+===================================
+2025-10-17 20:45:35 | INFO     | main | ✅  Configuration valida
+ted successfully
+2025-10-17 20:45:35 | INFO     | market_scanner | 🚀 Initializi
+ng Trading Signal System...
+2025-10-17 20:45:35 | INFO     | database | 🔌 Connecting to Po
+stgreSQL database...
+2025-10-17 20:45:35 | INFO     | database | ✅  Database initial
+ized successfully
+2025-10-17 20:45:35 | INFO     | exchange_manager | 🌐 Initiali
+zing exchange connections...
+2025-10-17 20:45:35 | INFO     | mexc | 🚀 Initializing MEXC Fu
+tures client...
+^[[B2025-10-17 20:45:43 | INFO     | exchange | ✅  mexc connect
+ion successful
+2025-10-17 20:45:43 | INFO     | mexc | ✅  MEXC Futures initial
+ized - 3120 markets loaded
+2025-10-17 20:45:43 | INFO     | exchange_manager | ✅  Initiali
+zed 1 exchange(s): ['mexc']
+2025-10-17 20:45:44 | INFO     | telegram_signals | ✅  Telegram
+ signal bot initialized
+2025-10-17 20:45:44 | INFO     | telegram_monitoring | ✅  Teleg
+ram monitoring bot initialized
+2025-10-17 20:45:45 | INFO     | telegram_monitoring | ✅  Monit
+oring alert sent: info
+2025-10-17 20:45:45 | INFO     | market_scanner | ✅  All system
+s initialized successfully!
+2025-10-17 20:45:45 | INFO     | main | 🚀 Trading Signal Syste
+m is now RUNNING!
+2025-10-17 20:45:45 | INFO     | market_scanner | 🔄 Starting c
+ontinuous scan (interval: 60s)
+2025-10-17 20:45:45 | INFO     | market_scanner |
+============================================================
+2025-10-17 20:45:45 | INFO     | market_scanner | 🔍 SCAN #1 -
+2025-10-17 20:45:45 UTC
+2025-10-17 20:45:45 | INFO     | market_scanner | =============
+===============================================
+2025-10-17 20:45:45 | INFO     | market_scanner | 🏥 Checking e
+xchange health...
+2025-10-17 20:45:45 | INFO     | exchange | ✅  mexc connection
+successful
+2025-10-17 20:45:45 | INFO     | market_scanner | 📊 Scanning m
+arkets for signals...
+2025-10-17 20:45:45 | INFO     | signal_generator | 🔍 Starting
+ market scan...
+2025-10-17 20:45:45 | INFO     | signal_generator | 📋 Scanning
+ 20 coins across 3 timeframes...
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for BTC/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for BTC/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for BTC/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ETH/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ETH/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ETH/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for BNB/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for BNB/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for BNB/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for SOL/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for SOL/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for SOL/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for XRP/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for XRP/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for XRP/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ADA/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ADA/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ADA/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for DOGE/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for DOGE/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for DOGE/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for AVAX/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for AVAX/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for AVAX/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for DOT/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for DOT/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for DOT/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for MATIC/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for MATIC/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for MATIC/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for LINK/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for LINK/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for LINK/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for UNI/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for UNI/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for UNI/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ATOM/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ATOM/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ATOM/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for LTC/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for LTC/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for LTC/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for APT/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for APT/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for APT/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ARB/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ARB/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for ARB/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for OP/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for OP/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for OP/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for SUI/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for SUI/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for SUI/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for INJ/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for INJ/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for INJ/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for TIA/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for TIA/USDT
+2025-10-17 20:45:45 | WARNING  | signal_generator | ⚠️  binance
+ not available for TIA/USDT
+2025-10-17 20:45:45 | INFO     | signal_generator | ✅  Scan com
+plete: 60 analyzed, 0 signals found
+2025-10-17 20:45:45 | INFO     | market_scanner | ℹ️  No signal
+s detected in this scan
+2025-10-17 20:45:45 | INFO     | telegram_monitoring | ✅  Monit
+oring alert sent: info
+2025-10-17 20:45:45 | INFO     | market_scanner | 😴 Sleeping f
+or 60s until next scan...

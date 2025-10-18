@@ -1,0 +1,126 @@
+ True, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-18 00:40:05 | ERROR    | database | ❌  Failed to add to
+ watchlist: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityEr
+ror) <class 'asyncpg.exceptions.UniqueViolationError'>: duplica
+te key value violates unique constraint "ix_watchlist_symbol"
+DETAIL:  Key (symbol)=(ATOM/USDT) already exists.
+[SQL: INSERT INTO watchlist (symbol, exchange, is_active, last_
+scanned, notes) VALUES ($1::VARCHAR, $2::VARCHAR, $3::BOOLEAN,
+$4::TIMESTAMP WITHOUT TIME ZONE, $5::VARCHAR) RETURNING watchli
+st.id, watchlist.added_at]
+[parameters: ('ATOM/USDT', 'mexc', True, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-18 00:40:05 | ERROR    | database | ❌  Failed to add to
+ watchlist: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityEr
+ror) <class 'asyncpg.exceptions.UniqueViolationError'>: duplica
+te key value violates unique constraint "ix_watchlist_symbol"
+DETAIL:  Key (symbol)=(LTC/USDT) already exists.
+[SQL: INSERT INTO watchlist (symbol, exchange, is_active, last_
+scanned, notes) VALUES ($1::VARCHAR, $2::VARCHAR, $3::BOOLEAN,
+$4::TIMESTAMP WITHOUT TIME ZONE, $5::VARCHAR) RETURNING watchli
+st.id, watchlist.added_at]
+[parameters: ('LTC/USDT', 'mexc', True, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-18 00:40:05 | ERROR    | database | ❌  Failed to add to
+ watchlist: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityEr
+ror) <class 'asyncpg.exceptions.UniqueViolationError'>: duplica
+te key value violates unique constraint "ix_watchlist_symbol"
+DETAIL:  Key (symbol)=(APT/USDT) already exists.
+[SQL: INSERT INTO watchlist (symbol, exchange, is_active, last_
+scanned, notes) VALUES ($1::VARCHAR, $2::VARCHAR, $3::BOOLEAN,
+$4::TIMESTAMP WITHOUT TIME ZONE, $5::VARCHAR) RETURNING watchli
+st.id, watchlist.added_at]
+[parameters: ('APT/USDT', 'mexc', True, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-18 00:40:05 | ERROR    | database | ❌  Failed to add to
+ watchlist: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityEr
+ror) <class 'asyncpg.exceptions.UniqueViolationError'>: duplica
+te key value violates unique constraint "ix_watchlist_symbol"
+DETAIL:  Key (symbol)=(ARB/USDT) already exists.
+[SQL: INSERT INTO watchlist (symbol, exchange, is_active, last_
+scanned, notes) VALUES ($1::VARCHAR, $2::VARCHAR, $3::BOOLEAN,
+$4::TIMESTAMP WITHOUT TIME ZONE, $5::VARCHAR) RETURNING watchli
+st.id, watchlist.added_at]
+[parameters: ('ARB/USDT', 'mexc', True, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-18 00:40:05 | ERROR    | database | ❌  Failed to add to
+ watchlist: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityEr
+ror) <class 'asyncpg.exceptions.UniqueViolationError'>: duplica
+te key value violates unique constraint "ix_watchlist_symbol"
+DETAIL:  Key (symbol)=(OP/USDT) already exists.
+[SQL: INSERT INTO watchlist (symbol, exchange, is_active, last_
+scanned, notes) VALUES ($1::VARCHAR, $2::VARCHAR, $3::BOOLEAN,
+$4::TIMESTAMP WITHOUT TIME ZONE, $5::VARCHAR) RETURNING watchli
+st.id, watchlist.added_at]
+[parameters: ('OP/USDT', 'mexc', True, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-18 00:40:05 | ERROR    | database | ❌  Failed to add to
+ watchlist: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityEr
+ror) <class 'asyncpg.exceptions.UniqueViolationError'>: duplica
+te key value violates unique constraint "ix_watchlist_symbol"
+DETAIL:  Key (symbol)=(SUI/USDT) already exists.
+[SQL: INSERT INTO watchlist (symbol, exchange, is_active, last_
+scanned, notes) VALUES ($1::VARCHAR, $2::VARCHAR, $3::BOOLEAN,
+$4::TIMESTAMP WITHOUT TIME ZONE, $5::VARCHAR) RETURNING watchli
+st.id, watchlist.added_at]
+[parameters: ('SUI/USDT', 'mexc', True, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-18 00:40:05 | ERROR    | database | ❌  Failed to add to
+ watchlist: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityEr
+ror) <class 'asyncpg.exceptions.UniqueViolationError'>: duplica
+te key value violates unique constraint "ix_watchlist_symbol"
+DETAIL:  Key (symbol)=(INJ/USDT) already exists.
+[SQL: INSERT INTO watchlist (symbol, exchange, is_active, last_
+scanned, notes) VALUES ($1::VARCHAR, $2::VARCHAR, $3::BOOLEAN,
+$4::TIMESTAMP WITHOUT TIME ZONE, $5::VARCHAR) RETURNING watchli
+st.id, watchlist.added_at]
+[parameters: ('INJ/USDT', 'mexc', True, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-18 00:40:05 | ERROR    | database | ❌  Failed to add to
+ watchlist: (sqlalchemy.dialects.postgresql.asyncpg.IntegrityEr
+ror) <class 'asyncpg.exceptions.UniqueViolationError'>: duplica
+te key value violates unique constraint "ix_watchlist_symbol"
+DETAIL:  Key (symbol)=(TIA/USDT) already exists.
+[SQL: INSERT INTO watchlist (symbol, exchange, is_active, last_
+scanned, notes) VALUES ($1::VARCHAR, $2::VARCHAR, $3::BOOLEAN,
+$4::TIMESTAMP WITHOUT TIME ZONE, $5::VARCHAR) RETURNING watchli
+st.id, watchlist.added_at]
+[parameters: ('TIA/USDT', 'mexc', True, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2025-10-18 00:40:05 | INFO     | database | ✅  Added 20 coins t
+o watchlist
+2025-10-18 00:40:05 | INFO     | market_scanner | 🔍 Filtering
+coins by volume > $5,000,000...
+2025-10-18 00:40:05 | INFO     | database | 🔍 Filtering 80 coi
+ns by volume > $5,000,000...
+2025-10-18 00:40:05 | INFO     | database | ✅  Volume filter co
+mplete: 0 coins active, 0 filtered out
+2025-10-18 00:40:05 | INFO     | exchange_manager | 🌐 Initiali
+zing exchange connections...
+2025-10-18 00:40:05 | INFO     | mexc | 🚀 Initializing MEXC Fu
+tures client...
+2025-10-18 00:40:14 | INFO     | exchange | ✅  mexc connection
+successful
+2025-10-18 00:40:14 | INFO     | mexc | ✅  MEXC Futures initial
+ized - 3120 markets loaded
+2025-10-18 00:40:14 | INFO     | exchange_manager | ✅  Initiali
+zed 1 exchange(s): ['mexc']
+2025-10-18 00:40:14 | INFO     | telegram_signals | ✅  Telegram
+ signal bot initialized
+^C
+✋  Interrupted by user. Goodbye!
+mexc requires to release all resources with an explicit call to
+ the .close() coroutine. If you are using the exchange instance
+ with async coroutines, add `await exchange.close()` to your co
+de into a place when you're done with the exchange and don't ne
+ed the exchange instance anymore (at the end of your async coro
+utine).
+Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler ob
+ject at 0x7b1e1e05fd90>, 436618.606309113)])', 'deque([(<aiohtt
+p.client_proto.ResponseHandler object at 0x7b1e0e929a90>, 43662
+5.336898633)])']
+connector: <aiohttp.connector.TCPConnector object at 0x7b1e211d
+e390>
+(venv) ubuntu@ip-172-31-26-23:~/money$ ~~~~~~~~~~~~~~~~~~

@@ -1,0 +1,101 @@
+p-172-31-26-23:~/money$ python3 main.py
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║   🚀  TRADING SIGNAL SYSTEM - ENTERPRISE GRADE  🚀           ║
+║                                                              ║
+║   Multi-Exchange Futures Signal Generator                   ║
+║   Binance | Bybit | MEXC                                    ║
+║                                                              ║
+║   16+ Technical Indicators | Smart Money Concepts           ║
+║   Real-time Telegram Alerts | No Room For Errors            ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+============================================================
+🚀 TRADING SIGNAL SYSTEM CONFIGURATION
+============================================================
+📊 ACTIVE EXCHANGES:
+  ✅  MEXC
+📱 TELEGRAM:
+  Signal Bot: ✅
+  Monitor Bot: ✅
+💾 DATABASE:
+  Host: localhost:5432
+  Database: trading
+⚙️  SYSTEM:
+  Min Confirmations: 2
+  Scan Interval: 60s
+  Timeframes: 15m, 1h, 4h
+  Backtesting: ❌
+  Dashboard: ✅
+📈 SIGNALS:
+  Medium Signal: 2+ confirmations
+  Strong Signal: 4+ confirmations
+  Max Signals/Hour: 10
+🎯 WATCHLIST: 20 coins
+============================================================
+2025-10-17 20:37:30 | INFO     | main | ✅  Configuration validated su
+ccessfully
+2025-10-17 20:37:30 | INFO     | market_scanner | 🚀 Initializing Tra
+ding Signal System...
+2025-10-17 20:37:30 | INFO     | database | 🔌 Connecting to PostgreS
+QL database...
+2025-10-17 20:37:30 | INFO     | database | ✅  Database initialized s
+uccessfully
+2025-10-17 20:37:30 | INFO     | exchange_manager | 🌐 Initializing e
+xchange connections...
+2025-10-17 20:37:30 | INFO     | mexc | 🚀 Initializing MEXC Futures
+client...
+2025-10-17 20:37:39 | INFO     | exchange | ✅  mexc connection succes
+sful
+2025-10-17 20:37:39 | INFO     | mexc | ✅  MEXC Futures initialized -
+ 3120 markets loaded
+2025-10-17 20:37:39 | INFO     | exchange_manager | ✅  Initialized 1
+exchange(s): ['mexc']
+2025-10-17 20:37:39 | ERROR    | telegram_signals | ❌  Failed to init
+ialize Telegram signal bot: AsyncClient.__init__() got an unexpected
+keyword argument 'proxy'
+2025-10-17 20:37:39 | ERROR    | main | ❌  Critical error in main: Fa
+iled to initialize Telegram bot: AsyncClient.__init__() got an unexpe
+cted keyword argument 'proxy'
+Traceback (most recent call last):
+  File "/home/ubuntu/money/notifications/telegram_signals.py", line 4
+0, in initialize
+    self.bot = Bot(token=settings.TELEGRAM_BOT_TOKEN)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/money/venv/lib/python3.11/site-packages/telegram
+/_bot.py", line 344, in __init__
+    HTTPXRequest(connection_pool_size=1)
+  File "/home/ubuntu/money/venv/lib/python3.11/site-packages/telegram
+/request/_httpxrequest.py", line 192, in __init__
+    self._client = self._build_client()
+                   ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/money/venv/lib/python3.11/site-packages/telegram
+/request/_httpxrequest.py", line 227, in _build_client
+    return httpx.AsyncClient(**self._client_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: AsyncClient.__init__() got an unexpected keyword argument
+'proxy'
+During handling of the above exception, another exception occurred:
+Traceback (most recent call last):
+  File "/home/ubuntu/money/main.py", line 48, in start
+    await self.scanner.initialize()
+  File "/home/ubuntu/money/core/market_scanner.py", line 43, in initi
+alize
+    await telegram_signal_bot.initialize()
+  File "/home/ubuntu/money/notifications/telegram_signals.py", line 5
+0, in initialize
+    raise CustomTelegramError(f"Failed to initialize Telegram bot: {s
+tr(e)}")
+utils.error_handler.TelegramError: Failed to initialize Telegram bot:
+ AsyncClient.__init__() got an unexpected keyword argument 'proxy'
+mexc requires to release all resources with an explicit call to the .
+close() coroutine. If you are using the exchange instance with async
+coroutines, add `await exchange.close()` to your code into a place wh
+en you're done with the exchange and don't need the exchange instance
+ anymore (at the end of your async coroutine).
+Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object a
+t 0x7e3e0d225ef0>, 422063.465899597)])', 'deque([(<aiohttp.client_pro
+to.ResponseHandler object at 0x7e3e04e58600>, 422070.098368401)])']
+connector: <aiohttp.connector.TCPConnector object at 0x7e3e0d795150>
+(venv) ubuntu@ip-172-31-26-23:~/money$

@@ -1,0 +1,179 @@
+║
+
+╚══════════════════════════════════════════════════════════════╝
+
+🚀 TRADING SIGNAL SYSTEM CONFIGURATION
+
+📊 ACTIVE EXCHANGES:
+✅  Binance
+📱 TELEGRAM:
+Signal Bot: ✅
+Monitor Bot: ✅
+💾 DATABASE:
+Host: localhost:5432
+Database: trading
+⚙️  SYSTEM:
+Min Confirmations: 2
+Scan Interval: 60s
+Timeframes: 15m, 1h, 4h
+Backtesting: ❌
+Dashboard: ✅
+📈 SIGNALS:
+Medium Signal: 2+ confirmations
+Strong Signal: 4+ confirmations
+Max Signals/Hour: 10
+🎯 WATCHLIST: 20 coins
+
+2025-10-17 20:23:04 | INFO     | main | ✅  Configuration validated successfully
+2025-10-17 20:23:04 | INFO     | market_scanner | 🚀 Initializing Trading Signal System...
+2025-10-17 20:23:04 | INFO     | database | 🔌 Connecting to PostgreSQL database...
+2025-10-17 20:23:04 | INFO     | database | ✅  Database initialized successfully
+2025-10-17 20:23:04 | INFO     | database | 📋 Initializing default watchlist...
+2025-10-17 20:23:04 | INFO     | database | ✅  Added 20 coins to watchlist
+2025-10-17 20:23:04 | INFO     | exchange_manager | 🌐 Initializing exchange connections...
+2025-10-17 20:23:04 | INFO     | binance | 🚀 Initializing Binance Futures client...
+2025-10-17 20:23:04 | ERROR    | binance | ❌  Binance initialization failed: binance GET https://ap
+i.binance.com/sapi/v1/margin/allPairs?timestamp=1760732584808&recvWindow=10000&signature=ba039a0eb0
+94b966d0763cb32e350d5a198be02f0a6cbf3eb535ae58f5e1d2ae 451  {
+"code": 0,
+"msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://w
+ww.binance.com/en/terms. Please contact customer service if you believe you received this message i
+n error."
+}
+Traceback (most recent call last):
+File "/home/ubuntu/money/exchanges/binance_client.py", line 39, in initialize
+await self.client.load_markets()
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 338, in load_markets
+raise e
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 330, in load_markets
+result = await self.markets_loading
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 295, in load_markets_helper
+currencies = await self.fetch_currencies()
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/binance.py", line 2
+853, in fetch_currencies
+results = await asyncio.gather(*promises)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/binance.py", line 1
+1452, in request
+response = await self.fetch2(path, api, method, params, headers, body, config)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 981, in fetch2
+raise e
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 972, in fetch2
+return await self.fetch(request['url'], request['method'], request['headers'], request['body'])
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 264, in fetch
+self.handle_http_status_code(http_status_code, http_status_text, url, method, http_response)
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/base/exchange.py", line 1749, in
+handle_http_status_code
+raise ErrorClass(self.id + ' ' + method + ' ' + url + ' ' + codeAsString + ' ' + reason + ' ' +
+body)
+ccxt.base.errors.ExchangeNotAvailable: binance GET https://api.binance.com/sapi/v1/margin/allPairs?
+timestamp=1760732584808&recvWindow=10000&signature=ba039a0eb094b966d0763cb32e350d5a198be02f0a6cbf3e
+b535ae58f5e1d2ae 451  {
+"code": 0,
+"msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://w
+ww.binance.com/en/terms. Please contact customer service if you believe you received this message i
+n error."
+}
+2025-10-17 20:23:04 | ERROR    | exchange_manager | ❌  Failed to initialize binance: Failed to init
+ialize Binance: binance GET https://api.binance.com/sapi/v1/margin/allPairs?timestamp=1760732584808
+&recvWindow=10000&signature=ba039a0eb094b966d0763cb32e350d5a198be02f0a6cbf3eb535ae58f5e1d2ae 451  {
+"code": 0,
+"msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://w
+ww.binance.com/en/terms. Please contact customer service if you believe you received this message i
+n error."
+}
+2025-10-17 20:23:04 | ERROR    | database | ❌  Failed to update exchange status: unsupported operan
+d type(s) for +=: 'NoneType' and 'int'
+Traceback (most recent call last):
+File "/home/ubuntu/money/exchanges/binance_client.py", line 39, in initialize
+await self.client.load_markets()
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 338, in load_markets
+raise e
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 330, in load_markets
+result = await self.markets_loading
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 295, in load_markets_helper
+currencies = await self.fetch_currencies()
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/binance.py", line 2
+853, in fetch_currencies
+results = await asyncio.gather(*promises)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/binance.py", line 1
+1452, in request
+response = await self.fetch2(path, api, method, params, headers, body, config)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 981, in fetch2
+raise e
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 972, in fetch2
+return await self.fetch(request['url'], request['method'], request['headers'], request['body'])
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/async_support/base/exchange.py",
+line 264, in fetch
+self.handle_http_status_code(http_status_code, http_status_text, url, method, http_response)
+File "/home/ubuntu/money/venv/lib/python3.11/site-packages/ccxt/base/exchange.py", line 1749, in
+handle_http_status_code
+raise ErrorClass(self.id + ' ' + method + ' ' + url + ' ' + codeAsString + ' ' + reason + ' ' +
+body)
+ccxt.base.errors.ExchangeNotAvailable: binance GET https://api.binance.com/sapi/v1/margin/allPairs?
+timestamp=1760732584808&recvWindow=10000&signature=ba039a0eb094b966d0763cb32e350d5a198be02f0a6cbf3e
+b535ae58f5e1d2ae 451  {
+"code": 0,
+"msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://w
+ww.binance.com/en/terms. Please contact customer service if you believe you received this message i
+n error."
+}
+During handling of the above exception, another exception occurred:
+Traceback (most recent call last):
+File "/home/ubuntu/money/exchanges/exchange_manager.py", line 83, in _init_exchange
+await client.initialize()
+File "/home/ubuntu/money/exchanges/binance_client.py", line 53, in initialize
+raise ExchangeConnectionError(f"Failed to initialize Binance: {str(e)}")
+utils.error_handler.ExchangeConnectionError: Failed to initialize Binance: binance GET https://api.
+binance.com/sapi/v1/margin/allPairs?timestamp=1760732584808&recvWindow=10000&signature=ba039a0eb094
+b966d0763cb32e350d5a198be02f0a6cbf3eb535ae58f5e1d2ae 451  {
+"code": 0,
+"msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://w
+ww.binance.com/en/terms. Please contact customer service if you believe you received this message i
+n error."
+}
+During handling of the above exception, another exception occurred:
+Traceback (most recent call last):
+File "/home/ubuntu/money/database/db_manager.py", line 286, in update_exchange_status
+status.consecutive_failures += 1
+TypeError: unsupported operand type(s) for +=: 'NoneType' and 'int'
+2025-10-17 20:23:04 | ERROR    | main | ❌  Critical error in main: No exchanges initialized success
+fully
+Traceback (most recent call last):
+File "/home/ubuntu/money/main.py", line 48, in start
+await self.scanner.initialize()
+File "/home/ubuntu/money/core/market_scanner.py", line 40, in initialize
+await exchange_manager.initialize()
+File "/home/ubuntu/money/exchanges/exchange_manager.py", line 75, in initialize
+raise ExchangeConnectionError("No exchanges initialized successfully")
+utils.error_handler.ExchangeConnectionError: No exchanges initialized successfully
+binance requires to release all resources with an explicit call to the .close() coroutine. If you a
+re using the exchange instance with async coroutines, add await exchange.close() to your code int
+o a place when you're done with the exchange and don't need the exchange instance anymore (at the e
+nd of your async coroutine).
+Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x73adb133f380>, 421195.6904
+83658), (<aiohttp.client_proto.ResponseHandler object at 0x73adb133f4d0>, 421195.69763237)])']
+connector: <aiohttp.connector.TCPConnector object at 0x73adb0a01490>
+(venv) ubuntu@ip-172-31-26-23:~/money$
+
